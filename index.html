@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abhijeet Tiwari — Full-Stack Developer</title>
+  <meta name="description" content="Abhijeet Tiwari's immersive solar system portfolio." />
+  <meta name="theme-color" content="#0a0a1a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <canvas id="solar-canvas"></canvas>
+  <div id="scroll-progress"></div>
+
+  <nav id="nav">
+    <div class="nav-logo">AT</div>
+    <div class="nav-links">
+      <a href="#hero" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#achievements" class="nav-link">Achievements</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+  </nav>
+
+  <div id="content">
+    <!-- HERO — Sun -->
+    <section id="hero" class="section">
+      <div class="section-inner hero-content">
+        <p class="hero-tag">FULL-STACK DEVELOPER · CREATIVE TECHNOLOGIST</p>
+        <h1 class="hero-title">
+          <span class="hero-line">ABHIJEET</span>
+          <span class="hero-line hero-line-accent">TIWARI</span>
+        </h1>
+        <p class="hero-subtitle">Crafting digital experiences at the intersection of code, design, and imagination.</p>
+        <div class="scroll-indicator">
+          <span>Scroll to explore</span>
+          <div class="scroll-arrow">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT — Earth -->
+    <section id="about" class="section">
+      <div class="section-inner">
+        <div class="section-label">01 — ABOUT</div>
+        <h2 class="section-title">Hello, World.</h2>
+        <div class="glass-card about-card">
+          <p>I'm Abhijeet — a passionate full-stack developer and creative technologist who thrives at the crossroads of engineering and art. I transform complex problems into elegant, human-centered solutions.</p>
+          <p>From AI-powered platforms to immersive 3D experiences, I believe great software should feel like magic.</p>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-number">5+</span><span class="stat-label">Projects</span></div>
+            <div class="stat"><span class="stat-number">5+</span><span class="stat-label">Hackathon Wins</span></div>
+            <div class="stat"><span class="stat-number">1+</span><span class="stat-label">Years Coding</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS — Mars -->
+    <section id="achievements" class="section">
+      <div class="section-inner">
+        <div class="section-label">02 — ACHIEVEMENTS</div>
+        <h2 class="section-title">Milestones.</h2>
+        <div class="card-grid">
+          <div class="glass-card achievement-card"><div class="achievement-icon">🏆</div><h3>Google GenAI Hackathon 2025</h3><p>Winner — Built an AI-powered multi-agent oversight system.</p></div>
+          <div class="glass-card achievement-card"><div class="achievement-icon">🎓</div><h3>Competitive Programmer</h3><p>1500+ rating on Leetcode and 400+ on CodeForces.</p></div>
+          <div class="glass-card achievement-card"><div class="achievement-icon">🥇</div><h3>Algoholics</h3><p>Secured 7th rank out of 600+ participants.</p></div>
+          <div class="glass-card achievement-card"><div class="achievement-icon">🎓</div><h3>INMO Qualified</h3><p>Qualified for Indian National Mathematical Olympiad.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS — Jupiter -->
+    <section id="projects" class="section">
+      <div class="section-inner">
+        <div class="section-label">03 — PROJECTS</div>
+        <h2 class="section-title">Things I've Built.</h2>
+        <div class="card-grid projects-grid">
+          <div class="glass-card project-card"><div class="project-tag">AI / Multi-Agent</div><h3>TAO</h3><p>Tiered Adversarial Oversight — Multi-agent AI with recursive trust hierarchy.</p><div class="project-tech"><span class="tech-pill">Python</span><span class="tech-pill">LangChain</span><span class="tech-pill">FastAPI</span></div></div>
+          <div class="glass-card project-card"><div class="project-tag">Healthcare</div><h3>BedMatrix</h3><p>Real-time hospital bed & resource optimizer with predictive ML.</p><div class="project-tech"><span class="tech-pill">React</span><span class="tech-pill">Node.js</span><span class="tech-pill">TensorFlow</span></div></div>
+          <div class="glass-card project-card"><div class="project-tag">Physics</div><h3>Gravity Sim</h3><p>N-body gravitational simulation with real-time 3D rendering.</p><div class="project-tech"><span class="tech-pill">C++</span><span class="tech-pill">OpenGL</span><span class="tech-pill">GLSL</span></div></div>
+          <div class="glass-card project-card"><div class="project-tag">Creative / 3D</div><h3>Solar Portfolio</h3><p>This website — immersive scroll-driven solar system with shaders.</p><div class="project-tech"><span class="tech-pill">Three.js</span><span class="tech-pill">GSAP</span><span class="tech-pill">GLSL</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS — Saturn -->
+    <section id="skills" class="section">
+      <div class="section-inner">
+        <div class="section-label">04 — SKILLS</div>
+        <h2 class="section-title">Tech Arsenal.</h2>
+        <div class="glass-card skills-card">
+          <div class="skill-category"><h3>Languages</h3><div class="skill-pills"><span class="skill-pill">JavaScript</span><span class="skill-pill">TypeScript</span><span class="skill-pill">Python</span><span class="skill-pill">C++</span><span class="skill-pill">Rust</span><span class="skill-pill">SQL</span></div></div>
+          <div class="skill-category"><h3>Frontend</h3><div class="skill-pills"><span class="skill-pill">React</span><span class="skill-pill">Next.js</span><span class="skill-pill">Three.js</span><span class="skill-pill">GSAP</span><span class="skill-pill">Tailwind CSS</span><span class="skill-pill">WebGL / GLSL</span></div></div>
+          <div class="skill-category"><h3>Backend & Infra</h3><div class="skill-pills"><span class="skill-pill">Node.js</span><span class="skill-pill">Express</span><span class="skill-pill">FastAPI</span><span class="skill-pill">PostgreSQL</span><span class="skill-pill">MongoDB</span><span class="skill-pill">Docker</span><span class="skill-pill">AWS</span></div></div>
+          <div class="skill-category"><h3>AI / ML</h3><div class="skill-pills"><span class="skill-pill">TensorFlow</span><span class="skill-pill">PyTorch</span><span class="skill-pill">LangChain</span><span class="skill-pill">OpenAI API</span><span class="skill-pill">Hugging Face</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT — Black Hole -->
+    <section id="contact" class="section">
+      <div class="section-inner contact-content">
+        <div class="section-label">05 — CONTACT</div>
+        <h2 class="section-title contact-title">Let's Connect.</h2>
+        <p class="contact-subtitle">Have an idea, a project, or just want to say hello?</p>
+        <div class="contact-links">
+          <a href="mailto:abhijeettiwari2006@gmail.com" class="contact-link glass-card" id="contact-email"><span class="contact-icon">✉</span><span>abhijeettiwari2006@gmail.com</span></a>
+          <a href="https://github.com/Ultramaroon-Decency" target="_blank" rel="noopener" class="contact-link glass-card" id="contact-github"><span class="contact-icon">⌘</span><span>GitHub</span></a>
+          <a href="https://www.linkedin.com/in/abhijeet-tiwari-9b7151207/" target="_blank" rel="noopener" class="contact-link glass-card" id="contact-linkedin"><span class="contact-icon">◈</span><span>LinkedIn</span></a>
+          <a href="https://leetcode.com/u/Ultramaroon/" target="_blank" rel="noopener" class="contact-link glass-card" id="contact-twitter"><span class="contact-icon">✦</span><span>Leetcode</span></a>
+        </div>
+        <p class="contact-footer">Designed & built by <strong>Abhijeet Tiwari</strong> — powered by Three.js, GSAP & caffeine ☕</p>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
